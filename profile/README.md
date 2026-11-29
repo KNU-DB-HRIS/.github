@@ -1,13 +1,13 @@
 # KNU-DB-HRIS
 
 Human Resource Information System
-국립공주대학교 데이터베이스 프로그래밍 Term Project · 2026
+국립공주대학교 데이터베이스 설계 Term Project · 2026
 
 KNU-DB-HRIS는 조직·인사·급여·평가·전자결재·문서 업무를 하나의 웹 서비스에서 관리하기 위한 **통합 인적자원관리 시스템(HRIS)** 프로젝트입니다. 자연어 질문으로 인사 데이터를 조회할 수 있는 **HR AI (NL2SQL)** 기능을 포함합니다.
 
 ## Team Members
 
-KNU-DB-HRIS는 국립공주대학교 데이터베이스 프로그래밍 Term Project를 위해 구성된 3인 개발팀입니다.
+KNU-DB-HRIS는 국립공주대학교 데이터베이스 설계 Term Project를 위해 구성된 3인 개발팀입니다.
 
 각 구성원은 프로젝트의 설계, 개발 및 통합 과정에 참여하며 협업을 통해 시스템을 완성해 나가고 있습니다.
 
